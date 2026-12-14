@@ -3,3 +3,11 @@ kind: Kustomization
 
 resources:
   - ../../base
+
+images:
+  - name: k8-learning-backend
+    newName: 926508937336.dkr.ecr.ap-south-1.amazonaws.com/k8-learning-backend
+    newTag: "1.0.0"
+  - name: k8-learning-frontend
+    newName: 926508937336.dkr.ecr.ap-south-1.amazonaws.com/k8-learning-frontend
+    newTag: "1.0.0"

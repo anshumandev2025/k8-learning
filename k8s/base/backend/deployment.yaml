@@ -14,8 +14,8 @@ spec:
     spec:
       containers:
         - name: backend
-          image: k8-learning-backend:1.0
-          imagePullPolicy: IfNotPresent
+          image: k8-learning-backend:1.0.0
+          imagePullPolicy: Always
           ports:
             - name: http
               containerPort: 5000
